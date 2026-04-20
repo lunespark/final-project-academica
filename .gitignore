@@ -1,0 +1,17 @@
+.DS_Store
+*.pyc
+__pycache__/
+.ipynb_checkpoints/
+
+# исходные материалы задания, в репо не нужны
+*.docx
+*.csv
+Assignment.xlsx
+Тестирование*.xlsx
+Данные*.xlsx
+
+# разрешаем нужное внутри папок
+!test-assignment/*.docx
+!python/data.csv
+!python/*.ipynb
+!excel/*.xlsx
